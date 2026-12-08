@@ -1,0 +1,73 @@
+Hi! it's Millie (@sillies of autumn/millies of autumn)
+
+this pack is a collection of scripts i've made for Codename Engine during my modding experience  I originally planned to stop doing anything with codename
+a long while ago, but kept going because i was bored and wanted to push it as far as i could without bursting a blood vessel out of anger 
+
+each script pack will have a description, and instructions on usage  PLEASE DO NOT IGNORE THEM  If you do and something breaks don't go crying to me like
+a little baby 
+
+some packs may contain bugs, known bugs will be included under the packs version listed in it's description  I will only iterate pack versions if the next codename update is
+a major one that modifies how hscript works and in turn breaks any of the scripts 
+
+I WILL NOT BACKPORT ANY OF THESE TO ANY VERSION THAT IM NOT ALREADY ON!! do that yourself
+
+thank you for reading! enjoy these delicious scripts ^_^ :3                                                                                 
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                     +&&                                                                   &&&&                      
+                     +   &&&&                                                           &&&  &                       
+                     +&      &&&&                                                   ;&&&    &&                       
+                      &           &&&                                            &&&        &$                       
+                       &             &&&$x             x&&&&   ;&&&xx       x&&&            &                        
+                       &&                +&&&&::    x&&             ;+&&&&&&&              &&                        
+                       x&                      &&&&&&                   &  :&&&&&&&&&&:    &                         
+                        &                                                          &&&    $&                         
+                        &&                                                          &&    &&                         
+                         &                   X$                                       $&& &&                         
+                         $&                   ;$                                        x&&                          
+                         :&                     &                                        &&                          
+                          &&                     &&                                      &&&                         
+                           &$                      &                                       &&                        
+                           &&                       &                                        &&&                     
+                            &x                       &                                         :&&+                  
+                             &       &&&&&&&          &:                                           &&&        $      
+     && &&&&:                &$    &&&        &&&&&&&&&&$                                     &&&&&       :&&&&&     
+     &;      &&&&            &&   +&&&           &&      &                                   &&&&&&&&&&&&     &      
+     &;          ;&&&&&&&&    &&  &&&&           &&      &                                    &;             &&      
+     &;                        &  &&&&&          &&                                           &x             &;      
+     &;                        &&&&&&&&                                                       &x             &       
+     &;                   :&&&&&&&&&&&&&&  &                                                  &:            &&       
+     &&           &&&&&&&&&&&&& :&x&&&&&&x                &&&&&                              &&            &x        
+      &         &&&&&           :&&&&&&                     x& &&                           &&            &&         
+      &$                       &&&&&+                            :&&                        &$           &&          
+      ;&                     :&&&;&&               &                &&                     x&           &x           
+       &:                   &&&   $x               &          +      &&;                   &          &&;            
+        &                       +&                 &&  ___--&&&--____&  &                  $&         &$              
+        +&                      &                     &      &      &x ;&                 &&       &&                
+          $&                    x&&&&&&              &$      &      &x ;&       ;        &&      &&x                 
+           :&&+                      &      &&&++    &$      &      &&&&&:    &&&&       &    ;$&                    
+              x&&                    &     x&&  x&&&&&       &    &&&   &:  &&:  +&&    x&  &&X                      
+                  &&&&&&&&           &&&&&&&         &&      &   &&+    &&&&        &&& $&   &&                      
+                        &                              &&&&&&&&&&                      &&&    &&                     
+                       x&                                                                      &&                    
+                       &                                                                        &                    
+                      &&                                                                        &$                   
+                      &                                                                          &                   
+                     +&                                                            &&            &&                  
+                     +&           ;&&&                                               &&          &&                  
+                     &&         &&x                                                    &&        &&                  
+                     &&       $&                                                         &X      &&                  
+                     &      ;&x                                                           :&:    &                   
+                     &     &&                                                               X&& &&                   
+                     &&    &                                                                    &&                   
+                     +&  ;&                                                                                          
+                      && &&                                                                                          
+                        &&                                                                                           
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
