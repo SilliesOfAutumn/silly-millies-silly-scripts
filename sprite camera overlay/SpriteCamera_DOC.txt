@@ -1,0 +1,19 @@
+Variables:
+
+
+the camera source this sprite copies its pixel printing from. can be changed dynamically, but the sprite wont resize and the result is undefined.
+
+| public | cameraToCopy:FlxCamera;
+
+
+whether to update the sprite to project the cameras pixels every frame. set this to false if you only want it to refresh once.
+
+| public | updateDraw:Bool = true;
+
+
+Methods:
+
+
+updates the sprites graphics to project the current frame drawn on the camera. can be called whenever, but using it manually is only useful if updateDraw is false.
+
+| public | function refreshFrame()

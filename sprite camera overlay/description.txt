@@ -1,0 +1,10 @@
+overlays a cameras pixels onto an FlxSprite
+
+add SpriteCamera.hx to your mod's source folder. this is so its easier to import the class
+
+
+known bugs:
+
+transparency works, but the sprites graphics arent properly cleared, so each frame taken draws on top of the last. leads to frame overlapping.
+
+this script has temporary keybinds still in it, remove those keybinds if theyre still in it!

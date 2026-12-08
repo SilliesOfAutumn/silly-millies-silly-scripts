@@ -1,0 +1,7 @@
+stage switching, basically self explanatory.
+
+only event parameter is for the name of the stage, everything else is automatically handled
+
+known bugs:
+
+some stage scripts break, this script pack was last tested during 1.0.1 experimental build progress, and has not been tested on the earliest stable, as well as RC builds.
